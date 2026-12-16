@@ -1,4 +1,4 @@
-## <💊 Pharmacy Sales & Drug Analysis (2025)>
+## 💊 Pharmacy Sales & Drug Analysis (2025)
 
 ## 📌 Project Overview:
 
@@ -34,20 +34,24 @@ The project uses sales data to generate meaningful business insights that can he
 
 ## 📊 Key Analysis:
 
-**1. Revenue Analysis**
+**1. Revenue Analysis:**
+
 -Calculated total revenue for each medicine using:
 Revenue = Units Sold × Unit Price
 
-**2. Top 10 Medicines**
+**2. Top 10 Medicines:**
+
 Identified the highest-performing medicines based on:
 - Units sold
 - Total revenue
 
-**3. Monthly Sales Growth**
+**3. Monthly Sales Growth:**
+
 Calculated Month-on-Month revenue growth:
 MoM Growth (%) = ((Current Month Revenue - Previous Month Revenue) / Previous Month Revenue) × 100
 
-**4. Branded vs Generic Analysis**
+**4. Branded vs Generic Analysis:**
+
 Compared:
 
 - Share of total units sold
