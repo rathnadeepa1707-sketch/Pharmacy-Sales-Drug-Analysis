@@ -36,7 +36,7 @@ The project uses sales data to generate meaningful business insights that can he
 
 **1. Revenue Analysis:**
 
--Calculated total revenue for each medicine using:
+Calculated total revenue for each medicine using:
 Revenue = Units Sold × Unit Price
 
 **2. Top 10 Medicines:**
