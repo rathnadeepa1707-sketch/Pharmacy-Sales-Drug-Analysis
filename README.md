@@ -1,4 +1,4 @@
-## 💊 Pharmacy Sales & Drug Analysis (2025)
+## <p align="center">💊 Pharmacy Sales & Drug Analysis (2025)</p>
 
 ## 📌 Project Overview:
 
